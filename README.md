@@ -45,3 +45,8 @@ Inspired by the craft and motion language of the Zajno studio site clone. This p
 
 ---
 
+
+
+## Author
+
+Built by [Krish Parekh](https://krishparekhdev.com), AI Engineer, Melbourne.
